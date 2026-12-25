@@ -235,8 +235,8 @@ const generations = [
     "members": [
        { "rank": "Top 1", "name": "Charvi Ahilya", "photo": "/images/charvi 2.jpg" },
         { "rank": "Top 2", "name": "Ishwari Kretayugi", "photo": "/images/ishwari.jpg" },
-        { "rank": "Top 3", "name": "Berje Balthazar", "photo": "/images/bertje 1.jpg" },
-        { "rank": "Top 4", "name": "Dorth Bartholomeo", "photo": "" },
+        { "rank": "Top 3", "name": "Bertje Balthazar", "photo": "/images/bertje 1.jpg" },
+        { "rank": "Top 4", "name": "Dortnh Bartholomeo", "photo": "" },
         { "rank": "Top 5", "name": "Chesterian Reylion", "photo": "" },
         { "rank": "Top 6", "name": "Yesabine Peonelyramine", "photo": "" },
         { "rank": "Top 7", "name": "Hagia Sophia", "photo": "" },

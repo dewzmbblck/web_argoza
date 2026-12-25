@@ -46,9 +46,9 @@ const contacts = [
         <div class="ag-hero-text">
           <div class="ag-row-wrap">
             <span role="status" class="ag-badge">GOD // PARENT</span>
-            <span class="t-label-sm muted">EST. 2023 — ZURICH / LONDON</span>
+            <span class="t-label-sm muted">EST. 2023 — ROLEPLAYER</span>
           </div>
-          <h1 class="t-display-lg">ARGOZA TEAM</h1>
+          <h1 class="t-display-lg">ARGOZA CREWS</h1>
           <p class="t-body-lg muted ag-prose">
            ARGOZA is a working team that comes together from all walks of life to form a strategic pattern that is different from the main one. We were formed with a cruel criminal soul, but we can make many people addicted to solving every series of missions that we create
           </p>
