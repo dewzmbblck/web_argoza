@@ -53,10 +53,10 @@ const contacts = [
            ARGOZA is a working team that comes together from all walks of life to form a strategic pattern that is different from the main one. We were formed with a cruel criminal soul, but we can make many people addicted to solving every series of missions that we create
           </p>
           <div class="ag-row-wrap">
-            <a href="#projects" class="ag-btn ag-btn-primary" style="color: #131316;">
-              <i class="bi bi-arrow-down" aria-hidden="true"></i> Explore Divisions
+            <a href="#crew" class="ag-btn ag-btn-primary" style="color: #131316;">
+              <i class="bi bi-arrow-down" aria-hidden="true"></i> Meet the Crews
             </a>
-            <!-- <a href="#nav-comparison" class="ag-btn ag-btn-secondary">Compare Nav Systems</a> -->
+            <a href="#contact" class="ag-btn ag-btn-secondary">Contact</a>
           </div>
         </div>
 
@@ -114,11 +114,11 @@ const contacts = [
       </section>
 
       <!-- FOUNDERS -->
-      <section class="ag-section">
+      <section id="crew" class="ag-section">
         <div class="ag-section-head">
           <div>
             <span class="t-label-md muted">02 // LEADERSHIP</span>
-            <h2 class="t-headline-lg">Team</h2>
+            <h2 class="t-headline-lg">Crews</h2>
           </div>
           <!-- <span class="t-label-sm muted">BOARD REGISTRY // 02 PRINCIPALS</span> -->
         </div>
@@ -193,7 +193,7 @@ const contacts = [
       </section> -->
 
       <!-- CONTACT -->
-      <section class="ag-section ag-contact">
+      <section id="contact" class="ag-section ag-contact">
         <div class="ag-contact-intro">
           <span class="t-label-md muted">04 // CONTACT</span>
           <h2 class="t-headline-lg">Headquarters &amp; Dispatch</h2>
